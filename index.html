@@ -1,10 +1,12 @@
 <!DOCTYPE html><meta charset="utf-8">
-<body style="font:16px monospace;direction:ltr;padding:20px;background:#111;color:#0f0">
-<pre id="o">…</pre>
+<body style="font:15px monospace;direction:ltr;padding:16px;background:#111;color:#0f0">
+<pre id="o"></pre>
+<button onclick="Website2APK.openExternal('tel:07701234567')">tel:</button>
+<button onclick="Website2APK.openExternal('market://details?id=com.sultan.sadairaq')">market:</button>
+<button onclick="Website2APK.openExternal('intent://#Intent;action=android.settings.SETTINGS;end')">intent:</button>
 <script>
 const o = document.getElementById('o');
 o.textContent = "origin: " + location.origin + "\n";
 o.textContent += "bridge: " + typeof Website2APK + "\n";
-try { o.textContent += "android_id: " + Website2APK.getUniqueDeviceID() + "\n"; }
-catch (e) { o.textContent += "ERR: " + e; }
+try { o.textContent += "android_id: " + Website2APK.getUniqueDeviceID(); } catch (e) { o.textContent += "ERR " + e; }
 </script></body>
