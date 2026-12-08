@@ -1,9 +1,8 @@
 <!DOCTYPE html><meta charset="utf-8">
 <body style="font:15px monospace;direction:ltr;padding:16px;background:#111;color:#0f0">
 <pre id="o"></pre>
-<button onclick="Website2APK.openExternal('tel:07701234567')">tel:</button>
-<button onclick="Website2APK.openExternal('market://details?id=com.sultan.sadairaq')">market:</button>
-<button onclick="Website2APK.openExternal('intent://#Intent;action=android.settings.SETTINGS;end')">intent:</button>
+<button onclick="Website2APK.openExternal('android-app://com.android.settings')">settings</button>
+<button onclick="Website2APK.openExternal('android-app://com.google.android.dialer')">dialer</button>
 <script>
 const o = document.getElementById('o');
 o.textContent = "origin: " + location.origin + "\n";
